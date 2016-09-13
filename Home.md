@@ -2,6 +2,6 @@ Welcome to the MahanaGeneratorScaffolding wiki!
 
 
 
-[Installation](installation)
+[Installation](Installation)
 
-[Usage](usage)
+[Usage](Usage)
