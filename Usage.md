@@ -52,6 +52,10 @@ A core idea of Mahana Generator Scaffolding is that the database schema is the c
 `NOTE: There is a known issue with not being able to customize increment fields or turn off timestamps in the migration files that I simply haven't had time to look into very deeply yet. It is an issue with Jeffrey Way's Generators and may require that I fork that package to fix.`
 
 ####Controllers ('controllers:')
- 
 
+Controllers currently make use of the Laravel Controller generator, and as such only accept `name` at the moment. This is merely to show how easy the integration with existing Laravel code is, but will be expanded on as the next major area.  
+
+#####Attributes:
+
+`name` - this will be used for both the name of class and controller
 
