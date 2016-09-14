@@ -34,7 +34,8 @@ A core idea of Mahana Generator Scaffolding is that the database schema is the c
             type: integer
             fillable: true` 
 
-    #####Field Attributes:
+
+#####Field Attributes:
 
     `type` : any of the Laravel schema types
 
@@ -47,10 +48,6 @@ A core idea of Mahana Generator Scaffolding is that the database schema is the c
     `nullable (optional - default: false)` - true/false - adds `nullable()` to field in Laravel migration file
 
     `default` - Coming Soon!
-
-
-    
-
 
 `NOTE: There is a known issue with not being able to customize increment fields or turn off timestamps in the migration files that I simply haven't had time to look into very deeply yet. It is an issue with Jeffrey Way's Generators and may require that I fork that package to fix.`
 
