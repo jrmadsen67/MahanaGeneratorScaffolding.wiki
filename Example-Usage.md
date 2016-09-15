@@ -38,4 +38,4 @@ controllers:
     Book:
         name: Book
     Author:
-        name: Author```
+        name: Author
