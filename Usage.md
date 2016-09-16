@@ -25,6 +25,8 @@ A core idea of Mahana Generator Scaffolding is that the database schema is the c
 
 `table (optional - default: left blank)` - will fill in the model `$table` variable
 
+`pivots (optional - default: left blank)` - will create pivot tables with this table and each of a comma-separated list. For example, if `table` is "books" and `pivots: authors, tests`, `authors_books` and `books_tests` will both be created
+
 `primary_key (optional - default: left blank)` - will fill in the model `$primary_key` variable
 
 `fields`: Each Field in the FieldList will have its own list of attributes under the name, so that it builds like this:
@@ -47,7 +49,7 @@ A core idea of Mahana Generator Scaffolding is that the database schema is the c
 
     `nullable (optional - default: false)` - true/false - adds `nullable()` to field in Laravel migration file
 
-    `default` - Coming Soon!
+    `default  (optional - default: none)` - string value, even if integer or float. Parser will look at `type` and make the decision of how to parse.
 
 `NOTE: There is a known issue with not being able to customize increment fields or turn off timestamps in the migration files that I simply haven't had time to look into very deeply yet. It is an issue with Jeffrey Way's Generators and may require that I fork that package to fix.`
 
