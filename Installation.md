@@ -13,7 +13,7 @@ Afterwards, in your `AppServiceProvider`, add:
 		}
     }    
 
-The default for your generator configuration files is /scaffolding/genscaffolding.yml. You may run:
+The default for your generator configuration files is /scaffolding/genscaffolding.yml, and is specified in the `jrmadsen67\MahanaScaffolding\config\mahana-scaffolding.php` file. If you wish to change this, you may run:
 
     artisan vendor:publish --provider="jrmadsen67\MahanaScaffolding\MahanaScaffoldingServiceProvider" --tag="mahana-scaffolding"
     
